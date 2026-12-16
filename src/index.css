@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Warm dark base. Class names stay the same; the tones are warmer than blue slate. */
+@theme {
+  --color-slate-950: #0e0c0a;
+  --color-slate-900: #191613;
+  --color-slate-800: #2a2520;
+  --color-slate-700: #3c352d;
+  --color-slate-600: #544a3f;
+  --color-slate-500: #85786b;
+  --color-slate-400: #b0a396;
+  --color-slate-300: #d0c5b9;
+  --color-slate-200: #e8dfd5;
+  --color-slate-100: #f5eee6;
+  --color-slate-50: #fcf8f2;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-slate-950);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft warm glow behind the app. Keeps the dark base and the green accent. */
+.app-shell {
+  background:
+    radial-gradient(60rem 30rem at 50% -12rem, rgba(16, 185, 129, 0.10), transparent 60%),
+    radial-gradient(40rem 24rem at 110% 8rem, rgba(245, 158, 11, 0.07), transparent 60%),
+    var(--color-slate-950);
+  background-attachment: fixed;
+}
